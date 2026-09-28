@@ -13,6 +13,6 @@
   "author": "Micah Riggan",
   "license": "MIT",
   "dependencies": {
-    "web3": "^1.2.9"
+    "web3": "^4.16.0"
   }
 }
